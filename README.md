@@ -3,6 +3,14 @@
 
 Teachers upload a lecture video. The app transcribes it, identifies the important concepts across the whole video, and generates multiple-choice questions for each concept. While students watch, the video pauses after the teacher finishes each concept and a question pops up. Teachers get a results dashboard showing how students performed.
 
+## 🚀 Frontend Deployment
+
+*Live Demo:* [IntelliSense Learning](https://intellisense-learning.vercel.app/)
+
+*Deployment Note:*
+
+The frontend is successfully deployed on Vercel. Backend integration is currently unavailable due to hosting plan limitations. Therefore, only the frontend interface is accessible in the live demo.
+
 ## Features
 
 **Teacher**
